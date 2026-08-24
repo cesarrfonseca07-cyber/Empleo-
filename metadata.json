@@ -1,0 +1,6 @@
+{
+  "name": "Portal de Empleo & Generador de Fichas",
+  "description": "Plataforma de empleo para Colombia y Bogotá con acceso a SPE, Bogotá Trabaja y LinkedIn, con generador y optimizador de fichas técnicas de vacantes y perfiles laborales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
